@@ -1,0 +1,137 @@
+\doxysection{Free\+Tree.\+h}
+\hypertarget{FreeTree_8h_source}{}\label{FreeTree_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{comment}{//}}
+\DoxyCodeLine{00002\ \textcolor{comment}{//\ Created\ by\ ovast\ on\ 5/9/2026.}}
+\DoxyCodeLine{00003\ \textcolor{comment}{//}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#ifndef\ ALG\_PROJEKT\_FREETREE\_H}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#define\ ALG\_PROJEKT\_FREETREE\_H}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <cstdio>}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <set>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <unordered\_map>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00013\ \textcolor{keyword}{using\ namespace\ }std;}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classFreeTree}{FreeTree}}\ \{}
+\DoxyCodeLine{00022\ \ \ \ \ std::unordered\_map<int,\ std::vector<int>>\ vertexNeighbours;}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ getVertexDegree(\textcolor{keywordtype}{int}\ vertex)\ \{}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ vertexFind\ =\ vertexNeighbours.find(vertex);}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (vertexFind\ ==\ vertexNeighbours.end())\ \{}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ (*vertexFind).second.size();}
+\DoxyCodeLine{00033\ \ \ \ \ \}}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{int}\ getMaxDepth(\textcolor{keywordtype}{int}\ vertex,\ set<int>\&\ visitedVertexes)\ \{}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ visitedVertexes.insert(vertex);}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ maxSubBranchDepth\ =\ 0;}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ neighbourVertex:\ this-\/>vertexNeighbours[vertex])\ \{}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!visitedVertexes.contains(neighbourVertex))\ \{}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//printf("{}Vertex\ \%d\ neighbour\ \%d\(\backslash\)n"{},vertex,neighbourVertex);}}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ currBranchDepth\ =\ getMaxDepth(neighbourVertex,visitedVertexes);}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (currBranchDepth\ >\ maxSubBranchDepth)\ \{}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ maxSubBranchDepth\ =\ currBranchDepth;}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ maxSubBranchDepth\ +\ 1;}
+\DoxyCodeLine{00052\ \ \ \ \ \}}
+\DoxyCodeLine{00053\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classFreeTree_aefa45cfd597bae16d6ad9a6ae3725cb8}{addEdge}}(\textcolor{keywordtype}{int}\ u,\ \textcolor{keywordtype}{int}\ v)\ \{}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ vertexNeighbours[u].push\_back(v);}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ vertexNeighbours[v].push\_back(u);}
+\DoxyCodeLine{00058\ \ \ \ \ \}}
+\DoxyCodeLine{00061\ \ \ \ \ pair<int,int>\ \mbox{\hyperlink{classFreeTree_a37ab4ca5cefd80f02aa15f366b141964}{findRootWithMinimalHeights\_legacy}}(\mbox{\hyperlink{classFreeTree}{FreeTree}}\ *ftree)\ \{}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ pair<int,int>\ vertexWithLowestDepth\ =\ \{-\/1,20000\};\ \textcolor{comment}{//\ <vertex,\ depth>}}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ \textcolor{keyword}{const}\&\ [vertex,\ neighbours]:\ ftree-\/>\mbox{\hyperlink{classFreeTree_af634940da3efb9f4f2b9eac5e25cabc6}{vertex\_neighbours}}())\ \{}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ set<int>\ visited;}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ currentMaxDepth\ =\ ftree-\/>getMaxDepth(vertex,\ visited);}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (currentMaxDepth\ <\ vertexWithLowestDepth.second)\ \{}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ vertexWithLowestDepth\ =\ \{vertex,\ currentMaxDepth\};}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ vertexWithLowestDepth;}
+\DoxyCodeLine{00072\ \ \ \ \ \}}
+\DoxyCodeLine{00076\ \ \ \ \ vector<int>\ \mbox{\hyperlink{classFreeTree_a632770e57e165bbf4287457bc7c7df72}{findRootsWithMinimalHeights}}()\ \{}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ unordered\_map<int,int>\ vertexesWithDegrees;\ \textcolor{comment}{//\ pair\ pro\ <vertex,\ kolik\ ma\ neighbours>}}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ vector<int>\ endVertices;}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ remainingVertices\ =\ this-\/>\mbox{\hyperlink{classFreeTree_af634940da3efb9f4f2b9eac5e25cabc6}{vertex\_neighbours}}().size();}
+\DoxyCodeLine{00080\ }
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ \textcolor{keyword}{const}\&\ [vertex,\ neighbors]\ :\ this-\/>\mbox{\hyperlink{classFreeTree_af634940da3efb9f4f2b9eac5e25cabc6}{vertex\_neighbours}}())\ \{\ \textcolor{comment}{//\ prvotni\ ziskani\ degree\ u\ kazdeho\ vertexu}}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \ \ \ \ vertexesWithDegrees[vertex]\ =\ neighbors.size();}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (vertexesWithDegrees[vertex]\ <=\ 1)\ \{\ \textcolor{comment}{//\ pokud\ je\ vertex\ koncovy,\ tak\ ho\ pridame\ do\ endVertices,\ aby\ jsme\ meli,\ kde\ zacit\ odstrihavani}}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ endVertices.push\_back(vertex);}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (vertexesWithDegrees.size()\ >\ 2)\ \{}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \ \ \ \ remainingVertices\ -\/=\ endVertices.size();\ \textcolor{comment}{//\ odceteme\ pocet\ verticies,\ ktere\ v\ tomhle\ cyklu\ odstrihneme}}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \ \ \ \ vector<int>\ newEndVertices;}
+\DoxyCodeLine{00091\ }
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ end\_vertex:\ endVertices)\ \{}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ x\ =\ this-\/>\mbox{\hyperlink{classFreeTree_af634940da3efb9f4f2b9eac5e25cabc6}{vertex\_neighbours}}()[end\_vertex];}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}\ neigbhour:\ x)\ \{}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (vertexesWithDegrees.contains(neigbhour))\ \{}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ vertexesWithDegrees[neigbhour]\ -\/=\ 1;}
+\DoxyCodeLine{00097\ }
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (vertexesWithDegrees[neigbhour]\ <=\ 1)\ \{}
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ newEndVertices.push\_back(neigbhour);}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ vertexesWithDegrees.erase(end\_vertex);}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \ \ \ \ endVertices\ =\ newEndVertices;}
+\DoxyCodeLine{00106\ }
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ endVertices;}
+\DoxyCodeLine{00109\ \ \ \ \ \}}
+\DoxyCodeLine{00112\ \ \ \ \ unordered\_map<int,\ std::vector<int>>\ \mbox{\hyperlink{classFreeTree_af634940da3efb9f4f2b9eac5e25cabc6}{vertex\_neighbours}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ vertexNeighbours;}
+\DoxyCodeLine{00114\ \ \ \ \ \}}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classFreeTree_ad9f415d6b156c742bed50ec4cfc63198}{printTree}}()\ \{}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (pair<\textcolor{keyword}{const}\ \textcolor{keywordtype}{int},\ vector<int>>\ vertex:\ vertexNeighbours)\ \{}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}Vertex:\ \%d\(\backslash\)n"{}},vertex.first);}
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ neigbhourVertex:\ vertex.second)\ \{}
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ printf(\textcolor{stringliteral}{"{}\(\backslash\)t\%d\(\backslash\)n"{}},neigbhourVertex);}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00124\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00125\ \ \ \ \ \}}
+\DoxyCodeLine{00129\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classFreeTree_aa69a8e8fc70a196246fb7e6c179f13e6}{loadEdgesFromFile}}(\textcolor{keywordtype}{string}\ filePath)\ \{}
+\DoxyCodeLine{00130\ }
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \ \ ifstream\ \ inputFile(filePath);}
+\DoxyCodeLine{00132\ }
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!inputFile.is\_open())\ \{}
+\DoxyCodeLine{00134\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{00135\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00136\ }
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{string}\ text;}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (getline\ (inputFile,\ text))\ \{}
+\DoxyCodeLine{00139\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ v1\ =\ stoi(text.substr(0,text.find(\textcolor{charliteral}{'\ '})));}
+\DoxyCodeLine{00140\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ v2\ =\ stoi(text.substr(text.find(\textcolor{charliteral}{'\ '})));}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \ \ \ \ this-\/>\mbox{\hyperlink{classFreeTree_aefa45cfd597bae16d6ad9a6ae3725cb8}{addEdge}}(v1,v2);}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00144\ }
+\DoxyCodeLine{00145\ \ \ \ \ \ \ \ \ inputFile.close();}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00147\ \ \ \ \ \}}
+\DoxyCodeLine{00148\ }
+\DoxyCodeLine{00149\ }
+\DoxyCodeLine{00150\ \};}
+\DoxyCodeLine{00151\ }
+\DoxyCodeLine{00152\ }
+\DoxyCodeLine{00153\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//ALG\_PROJEKT\_FREETREE\_H}}
+
+\end{DoxyCode}
