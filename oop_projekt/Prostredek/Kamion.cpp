@@ -3,3 +3,12 @@
 //
 
 #include "Kamion.h"
+
+bool Kamion::pripojitNaves() {
+    if (pocetNavesu >= 2) {
+        return false;
+    }
+    pocetNavesu++;
+    this->celkova_kapacita += kapacita_navesu;
+    return true;
+}

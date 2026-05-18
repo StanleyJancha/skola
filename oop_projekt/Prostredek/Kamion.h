@@ -18,6 +18,8 @@ public:
           pocetNavesu(pocet_navesu),
           kapacita_navesu(kapacita_navesu) {
     }
+
+    bool pripojitNaves();
 };
 
 
