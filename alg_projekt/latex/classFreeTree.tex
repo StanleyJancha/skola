@@ -1,0 +1,126 @@
+\doxysection{Free\+Tree Class Reference}
+\hypertarget{classFreeTree}{}\label{classFreeTree}\index{FreeTree@{FreeTree}}
+
+
+Třída reprezentující graf, který nemá směr a není cyklický  
+
+
+
+
+{\ttfamily \#include $<$Free\+Tree.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classFreeTree_aefa45cfd597bae16d6ad9a6ae3725cb8}{add\+Edge}} (int u, int v)
+\begin{DoxyCompactList}\small\item\em Přidá do stromu nové vertexy podle hrany. \end{DoxyCompactList}\item 
+pair$<$ int, int $>$ \mbox{\hyperlink{classFreeTree_a37ab4ca5cefd80f02aa15f366b141964}{find\+Root\+With\+Minimal\+Heights\+\_\+legacy}} (\mbox{\hyperlink{classFreeTree}{Free\+Tree}} \texorpdfstring{$\ast$}{*}ftree)
+\begin{DoxyCompactList}\small\item\em První pokus vytvoření algoritmu. Funguje, ale komplexita je O(\+V\texorpdfstring{$^\wedge$}{\string^}2) a najde pouzde jeden optimální kořen, i když jsou tam dva. \end{DoxyCompactList}\item 
+vector$<$ int $>$ \mbox{\hyperlink{classFreeTree_a632770e57e165bbf4287457bc7c7df72}{find\+Roots\+With\+Minimal\+Heights}} ()
+\begin{DoxyCompactList}\small\item\em Algoritmus pro nalezení optimalních kořenů free tree (volného stromu). Využívá se principu postupného odtraňování koncových vertexů. \end{DoxyCompactList}\item 
+unordered\+\_\+map$<$ int, std\+::vector$<$ int $>$ $>$ \mbox{\hyperlink{classFreeTree_af634940da3efb9f4f2b9eac5e25cabc6}{vertex\+\_\+neighbours}} () const
+\begin{DoxyCompactList}\small\item\em Getter pro vertex\+Neighbours. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classFreeTree_ad9f415d6b156c742bed50ec4cfc63198}{print\+Tree}} ()
+\begin{DoxyCompactList}\small\item\em Vypíše všechny vertexy a jejich neighbor vertexy. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classFreeTree_aa69a8e8fc70a196246fb7e6c179f13e6}{load\+Edges\+From\+File}} (string file\+Path)
+\begin{DoxyCompactList}\small\item\em Ze souboru načte dvojce čísel, které reprezentují hrany. Ty potom vloží do instance, na které se tato metoda zavolá \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Třída reprezentující graf, který nemá směr a není cyklický 
+
+\label{doc-func-members}
+\Hypertarget{classFreeTree_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classFreeTree_aefa45cfd597bae16d6ad9a6ae3725cb8}\index{FreeTree@{FreeTree}!addEdge@{addEdge}}
+\index{addEdge@{addEdge}!FreeTree@{FreeTree}}
+\doxysubsubsection{\texorpdfstring{addEdge()}{addEdge()}}
+{\footnotesize\ttfamily \label{classFreeTree_aefa45cfd597bae16d6ad9a6ae3725cb8} 
+void Free\+Tree\+::add\+Edge (\begin{DoxyParamCaption}\item[{int}]{u}{, }\item[{int}]{v}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Přidá do stromu nové vertexy podle hrany. 
+
+
+\begin{DoxyItemize}
+\item 
+\end{DoxyItemize}\Hypertarget{classFreeTree_a632770e57e165bbf4287457bc7c7df72}\index{FreeTree@{FreeTree}!findRootsWithMinimalHeights@{findRootsWithMinimalHeights}}
+\index{findRootsWithMinimalHeights@{findRootsWithMinimalHeights}!FreeTree@{FreeTree}}
+\doxysubsubsection{\texorpdfstring{findRootsWithMinimalHeights()}{findRootsWithMinimalHeights()}}
+{\footnotesize\ttfamily \label{classFreeTree_a632770e57e165bbf4287457bc7c7df72} 
+vector$<$ int $>$ Free\+Tree\+::find\+Roots\+With\+Minimal\+Heights (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Algoritmus pro nalezení optimalních kořenů free tree (volného stromu). Využívá se principu postupného odtraňování koncových vertexů. 
+
+
+\begin{DoxyItemize}
+\item \begin{DoxyReturn}{Returns}
+vector$<$int$>$ -\/ Množina nejoptimálnějších vertexů v ohledu na nejmenší výšku stromu 
+\end{DoxyReturn}
+
+\end{DoxyItemize}\Hypertarget{classFreeTree_a37ab4ca5cefd80f02aa15f366b141964}\index{FreeTree@{FreeTree}!findRootWithMinimalHeights\_legacy@{findRootWithMinimalHeights\_legacy}}
+\index{findRootWithMinimalHeights\_legacy@{findRootWithMinimalHeights\_legacy}!FreeTree@{FreeTree}}
+\doxysubsubsection{\texorpdfstring{findRootWithMinimalHeights\_legacy()}{findRootWithMinimalHeights\_legacy()}}
+{\footnotesize\ttfamily \label{classFreeTree_a37ab4ca5cefd80f02aa15f366b141964} 
+pair$<$ int, int $>$ Free\+Tree\+::find\+Root\+With\+Minimal\+Heights\+\_\+legacy (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classFreeTree}{Free\+Tree}} \texorpdfstring{$\ast$}{*}}]{ftree}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+První pokus vytvoření algoritmu. Funguje, ale komplexita je O(\+V\texorpdfstring{$^\wedge$}{\string^}2) a najde pouzde jeden optimální kořen, i když jsou tam dva. 
+
+
+\begin{DoxyItemize}
+\item \begin{DoxyReturn}{Returns}
+pair$<$int,int$>$ -\/ vrací pár dvou číselných hodnot. První značí vertex a druhé maximální hloubku tohoto vertexu 
+\end{DoxyReturn}
+
+\end{DoxyItemize}\Hypertarget{classFreeTree_aa69a8e8fc70a196246fb7e6c179f13e6}\index{FreeTree@{FreeTree}!loadEdgesFromFile@{loadEdgesFromFile}}
+\index{loadEdgesFromFile@{loadEdgesFromFile}!FreeTree@{FreeTree}}
+\doxysubsubsection{\texorpdfstring{loadEdgesFromFile()}{loadEdgesFromFile()}}
+{\footnotesize\ttfamily \label{classFreeTree_aa69a8e8fc70a196246fb7e6c179f13e6} 
+bool Free\+Tree\+::load\+Edges\+From\+File (\begin{DoxyParamCaption}\item[{string}]{file\+Path}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Ze souboru načte dvojce čísel, které reprezentují hrany. Ty potom vloží do instance, na které se tato metoda zavolá 
+
+
+\begin{DoxyItemize}
+\item \begin{DoxyReturn}{Returns}
+bool podle toho, jeslti se podařilo přečíst dataq ze souboru a načíst je 
+\end{DoxyReturn}
+
+\end{DoxyItemize}\Hypertarget{classFreeTree_ad9f415d6b156c742bed50ec4cfc63198}\index{FreeTree@{FreeTree}!printTree@{printTree}}
+\index{printTree@{printTree}!FreeTree@{FreeTree}}
+\doxysubsubsection{\texorpdfstring{printTree()}{printTree()}}
+{\footnotesize\ttfamily \label{classFreeTree_ad9f415d6b156c742bed50ec4cfc63198} 
+void Free\+Tree\+::print\+Tree (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Vypíše všechny vertexy a jejich neighbor vertexy. 
+
+
+\begin{DoxyItemize}
+\item 
+\end{DoxyItemize}\Hypertarget{classFreeTree_af634940da3efb9f4f2b9eac5e25cabc6}\index{FreeTree@{FreeTree}!vertex\_neighbours@{vertex\_neighbours}}
+\index{vertex\_neighbours@{vertex\_neighbours}!FreeTree@{FreeTree}}
+\doxysubsubsection{\texorpdfstring{vertex\_neighbours()}{vertex\_neighbours()}}
+{\footnotesize\ttfamily \label{classFreeTree_af634940da3efb9f4f2b9eac5e25cabc6} 
+unordered\+\_\+map$<$ int, std\+::vector$<$ int $>$ $>$ Free\+Tree\+::vertex\+\_\+neighbours (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Getter pro vertex\+Neighbours. 
+
+
+\begin{DoxyItemize}
+\item 
+\end{DoxyItemize}
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+Free\+Tree.\+h\end{DoxyCompactItemize}
