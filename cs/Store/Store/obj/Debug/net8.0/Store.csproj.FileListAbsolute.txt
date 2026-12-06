@@ -1,0 +1,11 @@
+/home/standa/RiderProjects/skola/Store/Store/bin/Debug/net8.0/Store.deps.json
+/home/standa/RiderProjects/skola/Store/Store/bin/Debug/net8.0/Store.dll
+/home/standa/RiderProjects/skola/Store/Store/bin/Debug/net8.0/Store.pdb
+/home/standa/RiderProjects/skola/Store/Store/obj/Debug/net8.0/Store.GeneratedMSBuildEditorConfig.editorconfig
+/home/standa/RiderProjects/skola/Store/Store/obj/Debug/net8.0/Store.AssemblyInfoInputs.cache
+/home/standa/RiderProjects/skola/Store/Store/obj/Debug/net8.0/Store.AssemblyInfo.cs
+/home/standa/RiderProjects/skola/Store/Store/obj/Debug/net8.0/Store.csproj.CoreCompileInputs.cache
+/home/standa/RiderProjects/skola/Store/Store/obj/Debug/net8.0/Store.dll
+/home/standa/RiderProjects/skola/Store/Store/obj/Debug/net8.0/refint/Store.dll
+/home/standa/RiderProjects/skola/Store/Store/obj/Debug/net8.0/Store.pdb
+/home/standa/RiderProjects/skola/Store/Store/obj/Debug/net8.0/ref/Store.dll

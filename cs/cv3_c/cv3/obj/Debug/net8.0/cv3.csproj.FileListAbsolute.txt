@@ -1,0 +1,4 @@
+/home/standa/RiderProjects/skola/cv3_c/cv3/obj/Debug/net8.0/cv3.GeneratedMSBuildEditorConfig.editorconfig
+/home/standa/RiderProjects/skola/cv3_c/cv3/obj/Debug/net8.0/cv3.AssemblyInfoInputs.cache
+/home/standa/RiderProjects/skola/cv3_c/cv3/obj/Debug/net8.0/cv3.AssemblyInfo.cs
+/home/standa/RiderProjects/skola/cv3_c/cv3/obj/Debug/net8.0/cv3.csproj.CoreCompileInputs.cache

@@ -1,0 +1,11 @@
+namespace cv2;
+
+[Flags]
+public enum ParseIntOption : byte
+{
+    NONE = 0,
+    ALLOW_WHITESPACES = 1,
+    ALLOW_NEGATIVE_NUMBERS = 2,
+    IGNORE_INVALID_CHARACTERS = 4,
+    All = ALLOW_WHITESPACES | ALLOW_NEGATIVE_NUMBERS | IGNORE_INVALID_CHARACTERS
+}

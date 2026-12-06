@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="fec70eac-4c90-453a-a26e-a066f2165646" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../cv2/ParseIntOption.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/Employee.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/HourlySalaryEmployee.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/Manager.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/MonthlySalaryEmployee.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/Person.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/Population.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/Secretary.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/Unemployed.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../cv5/cv5/Worker.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/CompositeBrick.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/CompositeBrick.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/Game.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/Game.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/bin/Debug/net8.0/cv1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/bin/Debug/net8.0/cv1.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/bin/Debug/net8.0/cv1.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/bin/Debug/net8.0/cv1.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/cv1.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/cv1.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/cv1.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/cv1.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/cv1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/cv1.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/cv1.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/cv1.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/ref/cv1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/ref/cv1.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/refint/cv1.dll" beforeDir="false" afterPath="$PROJECT_DIR$/../../cv1/obj/Debug/net8.0/refint/cv1.dll" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3KutHmV94biVrUJiH72lt7VxsGu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/standa/RiderProjects/skola/cv3_c",
+    "settings.editor.selected.configurable": "preferences.general"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fec70eac-4c90-453a-a26e-a066f2165646" name="Changes" comment="" />
+      <created>1792419209823</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792419209823</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

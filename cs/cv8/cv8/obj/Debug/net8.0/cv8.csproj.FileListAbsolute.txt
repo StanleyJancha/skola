@@ -1,0 +1,14 @@
+/home/standa/RiderProjects/skola/cv8/cv8/bin/Debug/net8.0/cv8
+/home/standa/RiderProjects/skola/cv8/cv8/bin/Debug/net8.0/cv8.deps.json
+/home/standa/RiderProjects/skola/cv8/cv8/bin/Debug/net8.0/cv8.runtimeconfig.json
+/home/standa/RiderProjects/skola/cv8/cv8/bin/Debug/net8.0/cv8.dll
+/home/standa/RiderProjects/skola/cv8/cv8/bin/Debug/net8.0/cv8.pdb
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/cv8.GeneratedMSBuildEditorConfig.editorconfig
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/cv8.AssemblyInfoInputs.cache
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/cv8.AssemblyInfo.cs
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/cv8.csproj.CoreCompileInputs.cache
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/cv8.dll
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/refint/cv8.dll
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/cv8.pdb
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/cv8.genruntimeconfig.cache
+/home/standa/RiderProjects/skola/cv8/cv8/obj/Debug/net8.0/ref/cv8.dll

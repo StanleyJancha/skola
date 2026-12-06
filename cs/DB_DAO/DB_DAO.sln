@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DB_DAO", "DB_DAO\DB_DAO.csproj", "{6ED50FBC-2CFD-4EBB-BA07-65261FF318FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6ED50FBC-2CFD-4EBB-BA07-65261FF318FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6ED50FBC-2CFD-4EBB-BA07-65261FF318FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6ED50FBC-2CFD-4EBB-BA07-65261FF318FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6ED50FBC-2CFD-4EBB-BA07-65261FF318FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,14 @@
+/home/standa/RiderProjects/skola/cv9/Tutorial10/bin/Debug/net10.0/Tutorial10
+/home/standa/RiderProjects/skola/cv9/Tutorial10/bin/Debug/net10.0/Tutorial10.deps.json
+/home/standa/RiderProjects/skola/cv9/Tutorial10/bin/Debug/net10.0/Tutorial10.runtimeconfig.json
+/home/standa/RiderProjects/skola/cv9/Tutorial10/bin/Debug/net10.0/Tutorial10.dll
+/home/standa/RiderProjects/skola/cv9/Tutorial10/bin/Debug/net10.0/Tutorial10.pdb
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/Tutorial10.GeneratedMSBuildEditorConfig.editorconfig
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/Tutorial10.AssemblyInfoInputs.cache
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/Tutorial10.AssemblyInfo.cs
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/Tutorial10.csproj.CoreCompileInputs.cache
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/Tutorial10.dll
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/refint/Tutorial10.dll
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/Tutorial10.pdb
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/Tutorial10.genruntimeconfig.cache
+/home/standa/RiderProjects/skola/cv9/Tutorial10/obj/Debug/net10.0/ref/Tutorial10.dll
