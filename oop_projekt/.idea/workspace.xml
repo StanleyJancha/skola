@@ -3,11 +3,31 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/LiveTemplatesHousekeeping/HotspotSessionHintIsShown/@EntryValue" value="true" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="Project" targetName="oop_projekt" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="d1009980-dd1c-4e38-9911-9adcc65e8139" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/../alg_projekt/.idea/alg_projekt.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../alg_projekt/.idea/alg_projekt.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../alg_projekt/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../alg_projekt/main.cpp" afterDir="false" />
+    <list default="true" id="d918bc70-6ceb-46fb-be20-497191352cbb" name="Changes" comment="oop projekt&#10;pridani staticke tridy a metody do kamionu">
       <change beforePath="$PROJECT_DIR$/.idea/oop_projekt.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/oop_projekt.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,16 +37,48 @@
   <component name="ClangdSettings">
     <option name="formatViaClangd" value="false" />
   </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "StanleyJancha"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/StanleyJancha/skola.git",
+    "accountId": "d19a2555-1bd6-491b-9a3e-2c65c329760f"
+  }
+}]]></component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Pomocne/ID_Manager.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Pomocne/ID_Manager.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Pomocne/LogistickaKalkulacka.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Pomocne/LogistickaKalkulacka.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Pomocne/ToStringHelper.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Prostredek/Kamion.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Prostredek/Kamion.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Prostredek/Lod.cpp" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Prostredek/Lod.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Prostredek/NakladniAuto.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Prostredek/Prostredek.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Zasilky/Skladiste.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/main.cpp" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/main_Old.cpp" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="O36r3jFD" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 1
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
   <component name="ProjectId" id="3DcwjLrtN7OSihqnarA58SiZqCE" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -40,6 +92,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "git-widget-placeholder": "master",
@@ -47,18 +100,82 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="d1009980-dd1c-4e38-9911-9adcc65e8139" name="Changes" comment="" />
-      <created>1778594799793</created>
+      <changelist id="d918bc70-6ceb-46fb-be20-497191352cbb" name="Changes" comment="" />
+      <created>1776685292014</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1778594799793</updated>
-      <workItem from="1778594801060" duration="1632000" />
+      <updated>1776685292014</updated>
+      <workItem from="1776685293145" duration="14103000" />
+      <workItem from="1776765385376" duration="7494000" />
+      <workItem from="1776778010972" duration="768000" />
+      <workItem from="1777923401265" duration="47000" />
+      <workItem from="1777982907098" duration="8126000" />
+      <workItem from="1778055785110" duration="13000" />
+      <workItem from="1778350180287" duration="1234000" />
+      <workItem from="1778408411623" duration="6843000" />
+      <workItem from="1778503918538" duration="12000" />
+      <workItem from="1778594877353" duration="1670000" />
+      <workItem from="1779128849616" duration="4571000" />
+      <workItem from="1779133743358" duration="60000" />
     </task>
+    <task id="LOCAL-00001" summary="oop projekt">
+      <option name="closed" value="true" />
+      <created>1778415849984</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1778415849984</updated>
+    </task>
+    <task id="LOCAL-00002" summary="oop projekt&#10;pridani staticke tridy a metody do kamionu">
+      <option name="closed" value="true" />
+      <created>1779133486373</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1779133486373</updated>
+    </task>
+    <task id="LOCAL-00003" summary="oop projekt&#10;pridani staticke tridy a metody do kamionu">
+      <option name="closed" value="true" />
+      <created>1779133541410</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1779133541410</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="oop projekt" />
+    <MESSAGE value="oop projekt&#10;pridani staticke tridy a metody do kamionu" />
+    <option name="LAST_COMMIT_MESSAGE" value="oop projekt&#10;pridani staticke tridy a metody do kamionu" />
   </component>
 </project>
