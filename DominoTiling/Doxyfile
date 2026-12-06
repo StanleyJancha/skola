@@ -1,0 +1,18 @@
+PROJECT_NAME           = "Domino Tiling"
+PROJECT_BRIEF          = "Pocitani pokryti plochy AxB parketami 1x2 pomoci Bitmask DP"
+OUTPUT_DIRECTORY       = docs
+
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+INPUT                  = README.md main.cpp DominoTiling.h DominoTiling.cpp Helper.h
+USE_MDFILE_AS_MAINPAGE = README.md
+RECURSIVE              = NO
+
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
